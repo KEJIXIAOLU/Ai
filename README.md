@@ -107,4 +107,3 @@
 </div>
 </div>
 
-<img width="484" height="867" alt="60" src="https://github.com/user-attachments/assets/0b49fe59-f380-4532-bcdf-7c1efd7924f5" />
