@@ -56,7 +56,8 @@
 <p>如果在上面第三步测出 WebRTC 红色报错（真实 IP 泄露），千万不要再去折腾容易失效的浏览器老旧插件，最彻底、全软件通用的解决方案是开启客户端的 TUN 模式：</p>
 <p>1、技术原理：开启 TUN 模式后，客户端会在系统底层虚拟出一张网卡，强制接管电脑所有软件与浏览器的 TCP/UDP 底层流量。这样一来，浏览器的 WebRTC 请求也会被强制塞进代理通道，彻底堵死真实 IP 泄露漏洞。</p>
 <p>2、操作方法（以 Karing 为例）：打开 Karing 主界面，确保顶部处于 【规则】 模式。直接开启 【TUN 模式】 开关。</p>
-<p>3、刷新 <a href="https://aiproxyscan.com/chatgpt" target="_blank">AIProxyScan</a> 网站， WebRTC 检测瞬间变为绿色通过！</p>
+<p>3、刷新 <a href="https://aiproxyscan.com/chatgpt" target="_blank">AIProxyScan</a> 网站， WebRTC 检测瞬间变为绿色通过！
+![](./images/60-3.png)</p>
 
 
 <p><strong>日常使用提示：</strong>开启 TUN 模式并配合国内直连分流后，访问国内网站依然走本地高速宽带，不影响网速。日常使用 AI 和流媒体时，建议一直保持 TUN 模式开启。</p>
@@ -106,4 +107,5 @@
 <p>&nbsp;</p>
 </div>
 </div>
+
 
