@@ -58,6 +58,7 @@
 <p>2、操作方法（以 Karing 为例）：打开 Karing 主界面，确保顶部处于 【规则】 模式。直接开启 【TUN 模式】 开关。</p>
 <p>3、刷新 <a href="https://aiproxyscan.com/chatgpt" target="_blank">AIProxyScan</a> 网站， WebRTC 检测瞬间变为绿色通过！</p>
 
+<img src="./images/60-3.png" alt="图片描述">
 
 <p><strong>日常使用提示：</strong>开启 TUN 模式并配合国内直连分流后，访问国内网站依然走本地高速宽带，不影响网速。日常使用 AI 和流媒体时，建议一直保持 TUN 模式开启。</p>
 <p><strong>四、 客户端防关联分流：把 OpenAI 死死锁定在原生节点</strong></p>
